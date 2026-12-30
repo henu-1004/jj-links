@@ -22,11 +22,9 @@
 
 **P&ID 도면에서 배관 연결을 추출하고 검토하는 프로토타입.** PDF의 벡터 선을 읽어 주배관과 연결된 분기 후보를 찾고, 검토 지점을 원본 위에 표시합니다. 추출한 선과 좌표는 미리보기 이미지와 JSON으로 확인할 수 있습니다.
 
-### SEQ/CFC Auto · SEQ Extractor
+### [SEQ/CFC Auto · SEQ Extractor ↗](https://github.com/hyeonwooseo-jj/seq-cfc-auto)
 
 **시퀀스 플로우차트를 검토용 Excel로 변환하는 프로젝트.** CFD PDF에서 스텝, 조건, 장비 태그, 다음 스텝을 추출해 시퀀스별 시트로 정리합니다. PDF 파싱과 로컬 OCR을 사용하며 APROL 입력용 시트를 함께 만듭니다.
-
-*GitHub 저장소 등록 후 링크를 추가합니다.*
 
 ---
 
