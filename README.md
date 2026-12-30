@@ -10,7 +10,7 @@
 
 **I/O 변경과 검토 이력을 한 화면에서 보는 협업 웹 프로젝트.** 공유 I/O List를 편집하고, 변경 전후 값을 비교해 검토를 요청하거나 의견을 남길 수 있습니다. 통합 시연에서는 프로젝트 문서, 일정, 시운전 체크리스트와 보고서 작성 흐름도 함께 다룹니다.
 
-### [I/O Flow Automation ↗](https://github.com/hyeonwooseo-jj/private_io_flow_automation)
+### [I/O Automation ↗](https://github.com/hyeonwooseo-jj/private_io_automation)
 
 **I/O List에서 모듈 구성과 결선 목록을 만드는 Excel 자동화 프로젝트.** Excel 리본에서 신호를 검증·집계하고 Module Type, Module List, Termination List를 생성합니다. 사용자는 기존 Excel 작업 흐름을 유지하고, 반복 계산과 목록 생성은 Python 엔진이 맡습니다.
 
